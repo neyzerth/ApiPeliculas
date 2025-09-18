@@ -1,0 +1,5 @@
+# IDE's
+.idea/
+# .NET
+ApiPeliculas/bin/
+ApiPeliculas/obj/
